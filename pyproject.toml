@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rhbz-tools"
+version = "0.1.0"
+description = "Command-line utilities for Red Hat Bugzilla"
+readme = "README.md"
+requires-python = ">=3.7.9"
+dependencies = [
+    "requests>=2.28.0",
+]
+
+# Defines terminal commands and points them to python functions
+[project.scripts]
+rhbz-get-bug = "rhbz_tools.get_bug:main"
+rhbz-gdb-bugs = "rhbz_tools.gdb_bugs:main"
+rhbz-view-bug = "rhbz_tools.view_bug:main"

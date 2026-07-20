@@ -1,0 +1,35 @@
+*~
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging & Build Metadata (includes rhbz_tools.egg-info)
+*.egg-info/
+.eggs/
+build/
+dist/
+sdist/
+wheels/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & Coverage (if you add tests later)
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Developer & IDE configurations
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -11,7 +11,7 @@ def is_noise_comment(text):
     return True
 
   lines = [line.strip() for line in stripped.splitlines() if line.strip()]
-  if len(lines) == 1 and lines[0].startswith("Created attachment "):
+  if len(lines) == 2 and lines[0].startswith("Created attachment ") and lines[1].startswith("File: "):
     return True
 
   return False
